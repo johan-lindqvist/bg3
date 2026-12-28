@@ -14,7 +14,7 @@
 <symbol id="i-sun" viewBox="0 0 100 100"><g stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M50 4v12M50 84v12M4 50h12M84 50h12M17 17l9 9M74 74l9 9M83 17l-9 9M26 74l-9 9"/></g><circle cx="50" cy="50" r="27" fill="currentColor"/><path d="M51 28c13 12 17 19 17 28a18 18 0 0 1-36 0c0-7 4-12 8-15 0 5 2 8 5 8 5-4 2-12 6-21z" fill="#c43b2a"/></symbol>
 <symbol id="i-hand" viewBox="0 0 100 100"><path d="M30 95c-2-12-8-18-14-29-3-6 4-10 8-5l8 9-5-34c-1-7 8-8 10-2l6 25 1-32c0-7 9-7 10 0l1 32 7-26c2-6 10-4 9 2l-6 33 7-8c5-5 11 0 8 6-7 13-10 18-12 29z" fill="currentColor"/><path d="m50 58 4 8 9 1-6 6 2 9-9-4-9 4 2-9-6-6 9-1z" fill="#7a2136"/><g stroke="#ff7a45" stroke-width="4" stroke-linecap="round"><path d="M50 4v9M22 12l5 8M78 12l-5 8"/></g></symbol>
 </defs></svg>
-<nav class="top scroll" aria-label="Characters"><a href="#party">The party</a><a href="#bard">Main character</a><a href="#karlach">Karlach</a><a href="#laezel">Lae’zel</a><a href="#shadowheart">Shadowheart</a><a href="#sorlock">Sorlock</a></nav>
+<nav class="top scroll" aria-label="Characters"><a href="#party">The party</a><a href="#bard">Main character</a><a href="#karlach">Karlach</a><a href="#laezel">Lae’zel</a><a href="#shadowheart">Shadowheart</a><a class="old" href="#fire">Old: fire Sorcerer</a></nav>
 <main>
 <section class="view" id="v-party">
 <section class="band">
@@ -22,10 +22,9 @@
 <div class="party"><a class="hero-card" href="#bard"><svg aria-hidden="true"><use href="#i-bard"/></svg>
 <h3>Main character</h3><p class="final">Fighter 1 / Wizard 1 / Swords Bard 10</p><p>Locks enemies down, shoots, talks, picks locks</p></a><a class="hero-card" href="#laezel"><svg aria-hidden="true"><use href="#i-sword"/></svg>
 <h3>Lae’zel</h3><p class="final">Battle Master Fighter 12</p><p>Main melee damage</p></a><a class="hero-card" href="#karlach"><svg aria-hidden="true"><use href="#i-axe"/></svg>
-<h3>Karlach</h3><p class="final">Berserker Barbarian 5 / Thief 4 / Champion Fighter 3</p><p>Throws weapons and knocks enemies down</p></a><a class="hero-card" href="#shadowheart"><svg aria-hidden="true"><use href="#i-sun"/></svg>
-<h3>Shadowheart</h3><p class="final">Draconic Sorcerer 12</p><p>Bless and healing to level 4, then Twinned Haste and area damage</p></a></div>
-<div class="alt"><p>Shadowheart also has a second build, Shadowheart (Sorlock). It trades area damage for steady Eldritch Blasts and keeps Twinned Haste.</p><a class="hero-card" href="#sorlock"><svg aria-hidden="true"><use href="#i-hand"/></svg>
-<h3>Shadowheart, Sorlock</h3><p class="final">Draconic Sorcerer 10 / Hexblade Warlock 2</p><p>Twinned Haste and steady Eldritch Blasts</p></a></div>
+<h3>Karlach</h3><p class="final">Berserker Barbarian 5 / Thief 4 / Champion Fighter 3</p><p>Throws weapons and knocks enemies down</p></a><a class="hero-card" href="#shadowheart"><svg aria-hidden="true"><use href="#i-hand"/></svg>
+<h3>Shadowheart</h3><p class="final">Sorlock: Draconic Sorcerer 10 / Hexblade Warlock 2</p><p>Bless and healing to level 4, then Twinned Haste and Eldritch Blast</p></a></div>
+<p class="note oldnote"><b>Old alternative:</b> Shadowheart’s earlier <a href="#fire">fire Sorcerer build</a>. It is no longer part of the party plan.</p>
 </section>
 <section class="band find">
 <h2>Find an item</h2><div class="tools"><input id="q" type="search" placeholder="Item, place, trader or character" aria-label="Search items"><div class="acts" id="acts"><button data-a="0" aria-pressed="false">All acts</button><button data-a="1" aria-pressed="true">Act 1</button><button data-a="2" aria-pressed="false">Act 2</button><button data-a="3" aria-pressed="false">Act 3</button></div></div><p class="note" id="count" aria-live="polite"></p>
@@ -34,12 +33,12 @@
 <section class="band act2">
 <h2>Rebuilds at Withers</h2>
 <ol class="levels">
-<li><b class="lv">5</b><div><span><i>Who</i> Shadowheart</span><span><i>New build</i> Draconic Sorcerer</span></div></li>
+<li><b class="lv">5</b><div><span><i>Who</i> Shadowheart</span><span><i>New build</i> Draconic Sorcerer, then Hexblade Warlock at levels 6 and 7</span></div></li>
 <li><b class="lv">8</b><div><span><i>Who</i> Main character</span><span><i>New build</i> Fighter 1 / Wizard 1 / Swords Bard 6</span></div></li>
 <li><b class="lv">8</b><div><span><i>Who</i> Karlach</span><span><i>New build</i> Berserker Barbarian 5 / Thief 3</span></div></li></ol>
 </section>
 <section class="band src">
-<h2>Sources</h2><p>The main character, Karlach and Lae’zel have been checked against r/BG3Builds guides that match their builds. Shadowheart’s Sorcerer build has been partly checked, against a fire sorcerer guide written for playing alone. Her Cleric levels have not been checked. Most of the guides are older than Patch 8, so the item effects behind the latest changes were checked on <a href="https://bg3.wiki">bg3.wiki</a>. Each character’s tab lists its sources. The review assumes Balanced difficulty and Patch 8.</p><p>“You” means the main character. This is a fan-made guide, not affiliated with Larian Studios.</p>
+<h2>Sources</h2><p>The main character, Karlach and Lae’zel have been checked against r/BG3Builds guides that match their builds. Shadowheart’s Sorlock build is based on one Patch 8 guide from outside Reddit, and several of her items are judgement calls. Her Cleric levels have not been checked. Most of the guides are older than Patch 8, so the item effects behind the latest changes were checked on <a href="https://bg3.wiki">bg3.wiki</a>. Each character’s tab lists its sources. The review assumes Balanced difficulty and Patch 8.</p><p>“You” means the main character. This is a fan-made guide, not affiliated with Larian Studios.</p>
 </section>
 </section>
 <section class="view" id="v-bard" hidden>
@@ -317,7 +316,7 @@
 </section>
 </section>
 <section class="view" id="v-shadowheart" hidden>
-<header class="who"><svg class="crest" aria-hidden="true"><use href="#i-sun"/></svg><div><h1>Shadowheart</h1><p class="final">Draconic Sorcerer 12</p><div class="intro"><p><b>A Light Domain Cleric to level 4, then a fire Draconic Sorcerer who hastes Lae’zel and Karlach.</b> Rebuild her once at level 5 and stay pure Sorcerer to level 12.</p><p>Each act lists only new items, so keep wearing the rest. The level ranges are a rough guide: go by your level if you are ahead or behind.</p></div></div></header>
+<header class="who"><svg class="crest" aria-hidden="true"><use href="#i-hand"/></svg><div><h1>Shadowheart</h1><p class="final">Sorlock: Draconic Sorcerer 10 / Hexblade Warlock 2</p><div class="intro"><p><b>A Light Domain Cleric to level 4, then an Eldritch Blast caster who hastes Lae’zel and Karlach.</b> Rebuild her once at level 5, then add the two Warlock levels at 6 and 7.</p><p>Each act lists only new items, so keep wearing the rest. The level ranges are a rough guide: go by your level if you are ahead or behind.</p></div></div></header>
 <nav class="jump scroll" aria-label="Sections"><button data-to="shadowheart-a1">Act 1</button><button data-to="shadowheart-a2">Act 2</button><button data-to="shadowheart-a3">Act 3</button><button data-to="shadowheart-play">In play</button><button data-to="shadowheart-src">Sources</button></nav>
 <section class="band act1" id="shadowheart-a1">
 <h2>Act 1 <small>levels 1 to 7</small></h2>
@@ -333,86 +332,6 @@
 <li><b class="lv">1</b><div><span>Light Domain, with Bless, Healing Word and Guiding Bolt prepared</span></div></li>
 <li><b class="lv">3</b><div><span>Aid</span></div></li>
 <li><b class="lv">4</b><div><span>Spiritual Weapon, +2 WIS (now 18)</span></div></li></ol>
-<h3>Level 5: rebuild as a Sorcerer</h3>
-<ul class="scores">
-<li><b>8</b>STR</li>
-<li><b>14</b>DEX</li>
-<li class=hi><b>16</b>CON</li>
-<li><b>8</b>INT</li>
-<li><b>10</b>WIS</li>
-<li class=hi><b>17</b>CHA</li></ul><p>Pick levels 1 to 5 all at once when you rebuild her.</p>
-<ol class="levels">
-<li><b class="lv">1</b><div><span><i>Spell</i> Shield, Magic Missile</span><span><i>Other picks</i> Draconic Bloodline, Red (fire)</span></div></li>
-<li><b class="lv">2</b><div><span><i>Spell</i> Thunderwave</span><span><i>Other picks</i> Twinned Spell, Distant Spell</span></div></li>
-<li><b class="lv">3</b><div><span><i>Spell</i> Misty Step</span><span><i>Other picks</i> Quickened Spell</span></div></li>
-<li><b class="lv">4</b><div><span><i>Spell</i> Scorching Ray</span><span><i>Other picks</i> War Caster</span></div></li>
-<li><b class="lv">5</b><div><span><i>Spell</i> Haste</span></div></li>
-<li><b class="lv">6</b><div><span><i>Spell</i> Fireball</span></div></li>
-<li><b class="lv">7</b><div><span><i>Spell</i> Counterspell</span></div></li></ol>
-<h3>Items</h3><p>These are for the Sorcerer build, so store any you find before level 5.</p>
-<div class="items">
-<article class="item" data-k="the-spellsparkler" data-act="1"><button class="tick" aria-pressed="false" aria-label="Mark The Spellsparkler as found"></button><h4>The Spellsparkler</h4><p class="slot">Weapon</p><p class="why">Builds Lightning Charges when her spells deal damage</p><div class="where">Counsellor Florrick’s reward for saving her from the burning inn, Waukeen’s Rest (<span class="xy">X -63, Y 600</span>). Pick it from the three rewards</div></article>
-<article class="item" data-k="the-protecty-sparkswall" data-act="1"><button class="tick" aria-pressed="false" aria-label="Mark The Protecty Sparkswall as found"></button><h4>The Protecty Sparkswall</h4><p class="slot">Clothing</p><p class="why">Harder to resist spells, plus defence while she has Lightning Charges</p><div class="where">Gilded chest at the end of the trapped bridge, Grymforge (<span class="xy">X -645, Y 360</span>)</div></article>
-<article class="item" data-k="pearl-of-power-amulet" data-act="1"><button class="tick" aria-pressed="false" aria-label="Mark Pearl of Power Amulet as found"></button><h4>Pearl of Power Amulet</h4><p class="slot">Amulet</p><p class="why">Restores a spell slot of level 3 or lower once per long rest</p><div class="where">Omeluum, Myconid Colony, Underdark (<span class="xy">X 144, Y 29</span>), after Help Omeluum Investigate the Parasite</div></article></div>
-<div class="warn"><b>Easy to miss:</b>
-<ul>
-<li><b>The Spellsparkler:</b> once you get close to Waukeen’s Rest, save the people inside before you long rest, fast travel or enter another area. Otherwise the reward is lost.</li>
-<li><b>The Strange Ox:</b> leave it alive in Act 1. It carries Shadowheart’s hat in Act 2, but not yet.</li></ul></div>
-</section>
-<section class="band act2" id="shadowheart-a2">
-<h2>Act 2 <small>levels 8 and 9</small></h2>
-<h3>Levels</h3>
-<ol class="levels">
-<li><b class="lv">8</b><div><span><i>Spell</i> Dimension Door</span><span><i>Other picks</i> +2 CHA (now 19)</span></div></li>
-<li><b class="lv">9</b><div><span><i>Spell</i> Cone of Cold</span></div></li></ol>
-<h3>Items</h3>
-<div class="items">
-<article class="item" data-k="hat-of-fire-acuity" data-act="2"><button class="tick" aria-pressed="false" aria-label="Mark Hat of Fire Acuity as found"></button><h4>Hat of Fire Acuity</h4><p class="slot">Head</p><p class="why">Each fire hit makes her spells hit more often and harder to resist, up to +10</p><div class="where">Carried by the Strange Ox, in Dammon’s smithy at Last Light Inn (<span class="xy">X -28, Y 170</span>). You have to kill it. Backup in Act 3: the hill west of the barn, Rivington (<span class="xy">X 38, Y -149</span>)</div></article>
-<article class="item" data-k="cloak-of-protection" data-act="2"><button class="tick" aria-pressed="false" aria-label="Mark Cloak of Protection as found"></button><h4>Cloak of Protection</h4><p class="slot">Cloak</p><p class="why">+1 AC and saving throws</p><div class="where">Quartermaster Talli, near the Last Light Inn waypoint (<span class="xy">X -31, Y 130</span>)</div></article>
-<article class="item" data-k="spellcrux-amulet" data-act="2"><button class="tick" aria-pressed="false" aria-label="Mark Spellcrux Amulet as found"></button><h4>Spellcrux Amulet</h4><p class="slot">Amulet</p><p class="why">Restores any spell slot once per long rest</p><div class="where">Worn by the Warden, Moonrise Towers Prison (<span class="xy">X 569, Y -650</span>)</div></article></div>
-</section>
-<section class="band act3" id="shadowheart-a3">
-<h2>Act 3 <small>levels 10 to 12</small></h2>
-<h3>Levels</h3>
-<ol class="levels">
-<li><b class="lv">10</b><div><span><i>Spell</i> Ice Storm</span><span><i>Other picks</i> Heightened Spell</span></div></li>
-<li><b class="lv">11</b><div><span><i>Spell</i> Chain Lightning</span></div></li>
-<li><b class="lv">12</b><div><span><i>Spell</i> Disintegrate</span><span><i>Other picks</i> +1 CHA (now 20), +1 CON</span></div></li></ol>
-<h3>Items</h3>
-<div class="items">
-<article class="item" data-k="markoheshkir" data-act="3"><button class="tick" aria-pressed="false" aria-label="Mark Markoheshkir as found"></button><h4>Markoheshkir</h4><p class="slot">Weapon</p><p class="why">Boosts fire damage, adds a Fireball and a Wall of Fire per short rest, and gives one free cast per long rest</p><div class="where">Inside the magic globe, Ramazith’s Tower (<span class="xy">X 4970, Y 705</span>). Take the pale blue portal in Sorcerous Sundries (<span class="xy">X 13, Y -83</span>)</div></article>
-<article class="item" data-k="robe-of-the-weave" data-act="3"><button class="tick" aria-pressed="false" aria-label="Mark Robe of the Weave as found"></button><h4>Robe of the Weave</h4><p class="slot">Clothing</p><p class="why">+2 AC, and +1 to spell attacks and spell difficulty</p><div class="where">Same globe as Markoheshkir</div></article></div><p><b>Opening the magic globe:</b> cast See Invisibility to find the lever, then pass a DC 20 Arcana check. Each character gets one try, and failing sets off a trap.</p>
-</section>
-<section class="band play" id="shadowheart-play">
-<h2>In play</h2>
-<h3>Levels 1 to 4</h3>
-<ol class="list">
-<li>Cast Aid after each long rest, from level 3.</li>
-<li>Open fights with Bless, and keep her concentration on it.</li>
-<li>Use Spiritual Weapon as a bonus action, then Guiding Bolt for damage.</li>
-<li>Save Healing Word for picking up downed allies.</li></ol>
-<h3>From level 5</h3>
-<ol class="list">
-<li>Open with Twinned Haste on Lae’zel and Karlach. It costs 3 Sorcery Points, and they need to stand fairly close together.</li>
-<li>Stay out of reach. If she loses concentration, both allies lose their next turn.</li>
-<li>Follow up with Scorching Ray, then Fireball. Neither needs concentration, and every ray that hits charges the Hat of Fire Acuity.</li></ol><p>Against enemies immune to fire, use Chain Lightning and Disintegrate.</p><p>In Act 3, set Markoheshkir to Flame of Wrath before a fight. It takes an action and recharges on a short rest.</p>
-</section>
-<section class="band src" id="shadowheart-src">
-<h2>Sources</h2>
-<ul class="list">
-<li><a href="https://www.reddit.com/r/BG3Builds/comments/1b1l99p/lonewolf_fire_sorcerer_honour_mode/">Lonewolf Fire Sorcerer</a> (February 2024, 178 points, 54 comments). The hat, the Act 3 staff and robe, and the advice on fire immunity come from it. It also uses The Spellsparkler, The Protecty Sparkswall and both amulets.</li>
-<li>It was written for playing alone, so it has no Twinned Haste and takes different feats. Hasting the fighters, War Caster and the spell list are not backed by it.</li>
-<li>The author swaps the hat for another helmet in Act 3. Commenters say the hat is stronger, so it stays on here.</li>
-<li>The Cleric levels and using Shadowheart as the Sorcerer are judgement calls.</li>
-<li>Item effects were checked on <a href="https://bg3.wiki">bg3.wiki</a>, which contains story spoilers.</li></ul>
-</section>
-</section>
-<section class="view" id="v-sorlock" hidden>
-<header class="who"><svg class="crest" aria-hidden="true"><use href="#i-hand"/></svg><div><h1>Shadowheart, Sorlock</h1><p class="final">Draconic Sorcerer 10 / Hexblade Warlock 2</p><div class="intro"><p><b>An Eldritch Blast caster who still hastes Lae’zel and Karlach, ending as Sorcerer 10 / Warlock 2.</b> Rebuild her once at level 5, then add the two Warlock levels at 6 and 7. This replaces the fire build on <a href="#shadowheart">Shadowheart’s own tab</a>.</p><p>Each act lists only new items, so keep wearing the rest. The level ranges are a rough guide: go by your level if you are ahead or behind.</p></div></div></header>
-<nav class="jump scroll" aria-label="Sections"><button data-to="sorlock-a1">Act 1</button><button data-to="sorlock-a2">Act 2</button><button data-to="sorlock-a3">Act 3</button><button data-to="sorlock-play">In play</button><button data-to="sorlock-src">Sources</button></nav>
-<section class="band act1" id="sorlock-a1">
-<h2>Act 1 <small>levels 1 to 7</small></h2>
-<h3>Levels 1 to 4: Cleric</h3><p>Play her as the Light Domain Cleric on <a href="#shadowheart">Shadowheart’s own tab</a>. Nothing changes until level 5.</p>
 <h3>Level 5: rebuild as a Sorcerer</h3>
 <ul class="scores">
 <li><b>8</b>STR</li>
@@ -450,7 +369,7 @@
 <li>Long rest soon afterwards. She has to be down when you commit to the rest, so you may need to knock her out more than once.</li>
 <li>Quil visits and dies in her place. If another camp event takes that night, check that Alfira is still down before you rest again.</li></ol><p>The grove’s tieflings also have to survive Act 1, so don’t side with the goblins.</p></div></details>
 </section>
-<section class="band act2" id="sorlock-a2">
+<section class="band act2" id="shadowheart-a2">
 <h2>Act 2 <small>levels 8 and 9</small></h2>
 <h3>Levels</h3>
 <ol class="levels">
@@ -465,7 +384,7 @@
 <article class="item" data-k="potent-robe" data-act="2"><button class="tick" aria-pressed="false" aria-label="Mark Potent Robe as found"></button><h4>Potent Robe</h4><p class="slot">Clothing</p><p class="why">Adds her CHA to every beam again, and gives +1 AC and temporary hit points each turn</p><div class="where">
 <details><summary>Where (story spoiler)</summary>Only if Alfira is alive. Talk to Alfira at Last Light Inn (<span class="xy">X -66, Y 142</span>), then free the tieflings, including Lakrissa, from Moonrise Towers Prison and return to her. Do it before going far into the main quest, because the rescue can expire</details></div></article></div>
 </section>
-<section class="band act3" id="sorlock-a3">
+<section class="band act3" id="shadowheart-a3">
 <h2>Act 3 <small>levels 10 to 12</small></h2>
 <h3>Levels</h3>
 <ol class="levels">
@@ -479,8 +398,15 @@
 <article class="item" data-k="markoheshkir" data-act="3"><button class="tick" aria-pressed="false" aria-label="Mark Markoheshkir as found"></button><h4>Markoheshkir</h4><p class="slot">Weapon</p><p class="why">+1 to spell attacks and spell difficulty, and one free cast per long rest</p><div class="where">Inside the magic globe, Ramazith’s Tower (<span class="xy">X 4970, Y 705</span>). Take the pale blue portal in Sorcerous Sundries (<span class="xy">X 13, Y -83</span>)</div></article>
 <article class="item" data-k="robe-of-the-weave" data-act="3"><button class="tick" aria-pressed="false" aria-label="Mark Robe of the Weave as found"></button><h4>Robe of the Weave</h4><p class="slot">Clothing</p><p class="why">+2 AC, and +1 to spell attacks and spell difficulty</p><div class="where">Same globe as Markoheshkir</div></article></div><p><b>Opening the magic globe:</b> cast See Invisibility to find the lever, then pass a DC 20 Arcana check. Each character gets one try, and failing sets off a trap.</p><p><b>If you have Potent Robe,</b> keep wearing it and skip the Robe of the Weave. At 22 CHA it adds up to 18 damage per Eldritch Blast.</p>
 </section>
-<section class="band play" id="sorlock-play">
+<section class="band play" id="shadowheart-play">
 <h2>In play</h2>
+<h3>Levels 1 to 4</h3>
+<ol class="list">
+<li>Cast Aid after each long rest, from level 3.</li>
+<li>Open fights with Bless, and keep her concentration on it.</li>
+<li>Use Spiritual Weapon as a bonus action, then Guiding Bolt for damage.</li>
+<li>Save Healing Word for picking up downed allies.</li></ol>
+<h3>From level 5</h3>
 <ol class="list">
 <li>Before a fight, cast Light on her so the Coruscation Ring works in dark places.</li>
 <li>On turn 1, cast Twinned Haste on Lae’zel and Karlach for 3 Sorcery Points. Use her bonus action for Hexblade’s Curse on the toughest enemy.</li>
@@ -489,15 +415,90 @@
 <li>Turn Repelling Blast off when Lae’zel is next to the target, and on when there is a ledge behind it.</li>
 <li>Stay out of reach. If she loses concentration, both allies lose their next turn.</li></ol><p><b>Never cast Hex while Haste is up.</b> Both need concentration, so Haste would end. Hexblade’s Curse doesn’t, so use that instead.</p><p><b>Sorcery Points are tight at level 7.</b> She has 5, so Twinned Haste leaves too few for Quickened Spell. By level 12 she has 10, enough for Haste and two extra Eldritch Blasts.</p><p><b>Damage at level 12:</b> about 46 per Eldritch Blast on a cursed enemy if all three beams hit, with Birthright but no other item bonuses. Quickened Spell doubles that.</p>
 </section>
-<section class="band src" id="sorlock-src">
+<section class="band src" id="shadowheart-src">
 <h2>Sources</h2>
 <ul class="list">
 <li><a href="https://hacktheminotaur.com/baldurs-gate-3/ultimate-bg3-eldritch-blast-build/">Eldritch Blast build guide</a> (Hack the Minotaur, updated November 2026, Patch 8). The class split, starting as a Sorcerer, Hexblade, The Spellsparkler, The Protecty Sparkswall, Birthright and Markoheshkir come from it.</li>
 <li>The guide takes Warlock at levels 2 and 3. Here it waits until 6 and 7, so that Haste still arrives at level 5. Both CHA increases come from the guide. The War Caster alternative is a judgement call.</li>
 <li>It also suggests keeping Hex and Haste up together, which doesn’t work because both need concentration. Its Killer’s Sweetheart ring is left out because bg3.wiki says it only affects weapon attacks.</li>
 <li>Both rings, the Spineshudder Amulet, both shields, both pairs of gloves, the boots and the spell list are judgement calls.</li>
+<li>The Cleric levels, and using Shadowheart for this build, are judgement calls.</li>
 <li>No r/BG3Builds posts were checked for this build, because Reddit refused access.</li>
 <li>The melee-only and witness advice for Alfira is general knowledge. Item effects and locations, and the rest of the Alfira steps, were checked on <a href="https://bg3.wiki">bg3.wiki</a>, which contains story spoilers.</li></ul>
+</section>
+</section>
+<section class="view" id="v-fire" hidden>
+<header class="who"><svg class="crest" aria-hidden="true"><use href="#i-sun"/></svg><div><p class="tag">Old alternative, not in the party plan</p><h1>Fire Sorcerer</h1><p class="final">Draconic Sorcerer 12</p><div class="intro"><p><b>This was Shadowheart’s earlier build. Use <a href="#shadowheart">her Sorlock build</a> instead.</b> It is kept here for reference: more area damage, but no Eldritch Blast. She rebuilds at level 5 and stays pure Sorcerer to level 12.</p><p>Each act lists only new items, so keep wearing the rest. The level ranges are a rough guide: go by your level if you are ahead or behind.</p></div></div></header>
+<nav class="jump scroll" aria-label="Sections"><button data-to="fire-a1">Act 1</button><button data-to="fire-a2">Act 2</button><button data-to="fire-a3">Act 3</button><button data-to="fire-play">In play</button><button data-to="fire-src">Sources</button></nav>
+<section class="band act1" id="fire-a1">
+<h2>Act 1 <small>levels 1 to 7</small></h2>
+<h3>Levels 1 to 4: Cleric</h3><p>Same as <a href="#shadowheart">her main build</a>.</p>
+<h3>Level 5: rebuild as a Sorcerer</h3>
+<ul class="scores">
+<li><b>8</b>STR</li>
+<li><b>14</b>DEX</li>
+<li class=hi><b>16</b>CON</li>
+<li><b>8</b>INT</li>
+<li><b>10</b>WIS</li>
+<li class=hi><b>17</b>CHA</li></ul><p>Pick levels 1 to 5 all at once when you rebuild her.</p>
+<ol class="levels">
+<li><b class="lv">1</b><div><span><i>Spell</i> Shield, Magic Missile</span><span><i>Other picks</i> Draconic Bloodline, Red (fire)</span></div></li>
+<li><b class="lv">2</b><div><span><i>Spell</i> Thunderwave</span><span><i>Other picks</i> Twinned Spell, Distant Spell</span></div></li>
+<li><b class="lv">3</b><div><span><i>Spell</i> Misty Step</span><span><i>Other picks</i> Quickened Spell</span></div></li>
+<li><b class="lv">4</b><div><span><i>Spell</i> Scorching Ray</span><span><i>Other picks</i> War Caster</span></div></li>
+<li><b class="lv">5</b><div><span><i>Spell</i> Haste</span></div></li>
+<li><b class="lv">6</b><div><span><i>Spell</i> Fireball</span></div></li>
+<li><b class="lv">7</b><div><span><i>Spell</i> Counterspell</span></div></li></ol>
+<h3>Items</h3><p>These are for the Sorcerer build, so store any you find before level 5.</p>
+<div class="items">
+<article class="item" data-k="the-spellsparkler" data-act="1"><button class="tick" aria-pressed="false" aria-label="Mark The Spellsparkler as found"></button><h4>The Spellsparkler</h4><p class="slot">Weapon</p><p class="why">Builds Lightning Charges when her spells deal damage</p><div class="where">Counsellor Florrick’s reward for saving her from the burning inn, Waukeen’s Rest (<span class="xy">X -63, Y 600</span>). Pick it from the three rewards</div></article>
+<article class="item" data-k="the-protecty-sparkswall" data-act="1"><button class="tick" aria-pressed="false" aria-label="Mark The Protecty Sparkswall as found"></button><h4>The Protecty Sparkswall</h4><p class="slot">Clothing</p><p class="why">Harder to resist spells, plus defence while she has Lightning Charges</p><div class="where">Gilded chest at the end of the trapped bridge, Grymforge (<span class="xy">X -645, Y 360</span>)</div></article>
+<article class="item" data-k="pearl-of-power-amulet" data-act="1"><button class="tick" aria-pressed="false" aria-label="Mark Pearl of Power Amulet as found"></button><h4>Pearl of Power Amulet</h4><p class="slot">Amulet</p><p class="why">Restores a spell slot of level 3 or lower once per long rest</p><div class="where">Omeluum, Myconid Colony, Underdark (<span class="xy">X 144, Y 29</span>), after Help Omeluum Investigate the Parasite</div></article></div>
+<div class="warn"><b>Easy to miss:</b>
+<ul>
+<li><b>The Spellsparkler:</b> once you get close to Waukeen’s Rest, save the people inside before you long rest, fast travel or enter another area. Otherwise the reward is lost.</li>
+<li><b>The Strange Ox:</b> leave it alive in Act 1. It carries Shadowheart’s hat in Act 2, but not yet.</li></ul></div>
+</section>
+<section class="band act2" id="fire-a2">
+<h2>Act 2 <small>levels 8 and 9</small></h2>
+<h3>Levels</h3>
+<ol class="levels">
+<li><b class="lv">8</b><div><span><i>Spell</i> Dimension Door</span><span><i>Other picks</i> +2 CHA (now 19)</span></div></li>
+<li><b class="lv">9</b><div><span><i>Spell</i> Cone of Cold</span></div></li></ol>
+<h3>Items</h3>
+<div class="items">
+<article class="item" data-k="hat-of-fire-acuity" data-act="2"><button class="tick" aria-pressed="false" aria-label="Mark Hat of Fire Acuity as found"></button><h4>Hat of Fire Acuity</h4><p class="slot">Head</p><p class="why">Each fire hit makes her spells hit more often and harder to resist, up to +10</p><div class="where">Carried by the Strange Ox, in Dammon’s smithy at Last Light Inn (<span class="xy">X -28, Y 170</span>). You have to kill it. Backup in Act 3: the hill west of the barn, Rivington (<span class="xy">X 38, Y -149</span>)</div></article>
+<article class="item" data-k="cloak-of-protection" data-act="2"><button class="tick" aria-pressed="false" aria-label="Mark Cloak of Protection as found"></button><h4>Cloak of Protection</h4><p class="slot">Cloak</p><p class="why">+1 AC and saving throws</p><div class="where">Quartermaster Talli, near the Last Light Inn waypoint (<span class="xy">X -31, Y 130</span>)</div></article>
+<article class="item" data-k="spellcrux-amulet" data-act="2"><button class="tick" aria-pressed="false" aria-label="Mark Spellcrux Amulet as found"></button><h4>Spellcrux Amulet</h4><p class="slot">Amulet</p><p class="why">Restores any spell slot once per long rest</p><div class="where">Worn by the Warden, Moonrise Towers Prison (<span class="xy">X 569, Y -650</span>)</div></article></div>
+</section>
+<section class="band act3" id="fire-a3">
+<h2>Act 3 <small>levels 10 to 12</small></h2>
+<h3>Levels</h3>
+<ol class="levels">
+<li><b class="lv">10</b><div><span><i>Spell</i> Ice Storm</span><span><i>Other picks</i> Heightened Spell</span></div></li>
+<li><b class="lv">11</b><div><span><i>Spell</i> Chain Lightning</span></div></li>
+<li><b class="lv">12</b><div><span><i>Spell</i> Disintegrate</span><span><i>Other picks</i> +1 CHA (now 20), +1 CON</span></div></li></ol>
+<h3>Items</h3>
+<div class="items">
+<article class="item" data-k="markoheshkir" data-act="3"><button class="tick" aria-pressed="false" aria-label="Mark Markoheshkir as found"></button><h4>Markoheshkir</h4><p class="slot">Weapon</p><p class="why">Boosts fire damage, adds a Fireball and a Wall of Fire per short rest, and gives one free cast per long rest</p><div class="where">Inside the magic globe, Ramazith’s Tower (<span class="xy">X 4970, Y 705</span>). Take the pale blue portal in Sorcerous Sundries (<span class="xy">X 13, Y -83</span>)</div></article>
+<article class="item" data-k="robe-of-the-weave" data-act="3"><button class="tick" aria-pressed="false" aria-label="Mark Robe of the Weave as found"></button><h4>Robe of the Weave</h4><p class="slot">Clothing</p><p class="why">+2 AC, and +1 to spell attacks and spell difficulty</p><div class="where">Same globe as Markoheshkir</div></article></div><p><b>Opening the magic globe:</b> cast See Invisibility to find the lever, then pass a DC 20 Arcana check. Each character gets one try, and failing sets off a trap.</p>
+</section>
+<section class="band play" id="fire-play">
+<h2>In play</h2>
+<h3>From level 5</h3>
+<ol class="list">
+<li>Open with Twinned Haste on Lae’zel and Karlach. It costs 3 Sorcery Points, and they need to stand fairly close together.</li>
+<li>Stay out of reach. If she loses concentration, both allies lose their next turn.</li>
+<li>Follow up with Scorching Ray, then Fireball. Neither needs concentration, and every ray that hits charges the Hat of Fire Acuity.</li></ol><p>Against enemies immune to fire, use Chain Lightning and Disintegrate.</p><p>In Act 3, set Markoheshkir to Flame of Wrath before a fight. It takes an action and recharges on a short rest.</p>
+</section>
+<section class="band src" id="fire-src">
+<h2>Sources</h2>
+<ul class="list">
+<li><a href="https://www.reddit.com/r/BG3Builds/comments/1b1l99p/lonewolf_fire_sorcerer_honour_mode/">Lonewolf Fire Sorcerer</a> (February 2024, 178 points, 54 comments). The hat, the Act 3 staff and robe, and the advice on fire immunity come from it. It also uses The Spellsparkler, The Protecty Sparkswall and both amulets.</li>
+<li>It was written for playing alone, so it has no Twinned Haste and takes different feats. Hasting the fighters, War Caster and the spell list are not backed by it.</li>
+<li>The author swaps the hat for another helmet in Act 3. Commenters say the hat is stronger, so it stays on here.</li>
+<li>The Cleric levels and using Shadowheart as the Sorcerer are judgement calls.</li>
+<li>Item effects were checked on <a href="https://bg3.wiki">bg3.wiki</a>, which contains story spoilers.</li></ul>
 </section>
 </section>
 </main>
