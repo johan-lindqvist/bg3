@@ -98,3 +98,59 @@ input{font:16px "Alegreya Sans",sans-serif;color:var(--ink);background:#0006;bor
 .stack td:empty{display:none}}
 @media(prefers-reduced-motion:no-preference){.flame{animation:f 1.6s ease-in-out infinite alternate;transform-origin:800px 470px}
 @keyframes f{to{transform:scale(1.05,1.12)}}}
+
+/* Compact layout */
+body{font-size:16px;line-height:1.4}
+h1{font-size:clamp(28px,4vw,38px)}
+h2{font-size:clamp(23px,3vw,28px);margin-bottom:10px}
+h3{font-size:19px;margin:16px 0 6px}
+h4{font-size:17px}
+p{margin-bottom:8px}
+.top a{padding:9px 12px;min-height:44px}
+.band{padding-block:clamp(16px,2vw,24px)}
+.band>h3:first-of-type{margin-top:0}
+.scene svg{height:clamp(190px,22vw,260px)}
+.scene div{top:clamp(14px,2vw,24px);max-width:480px}
+.scene p{font-size:17px;margin:0}
+.party{gap:10px}
+.hero-card{display:grid;grid-template-columns:40px 1fr;column-gap:12px;align-content:start;padding:12px}
+.hero-card svg{width:40px;height:40px;grid-row:1/4}
+.hero-card h3{font-size:20px;margin:0 0 2px}
+.hero-card p{font-size:15px;margin:0 0 2px;grid-column:2}
+.alt{margin-top:10px;gap:16px}
+.who{padding-block:16px;gap:20px}
+.who .crest{width:84px;height:84px}
+.who .final{font-size:17px;margin:2px 0 6px}
+.who p{max-width:none;margin-bottom:4px}
+.jump{padding-block:6px}
+.jump button,.acts button{padding:6px 14px}
+.scores{grid-template-columns:repeat(6,minmax(0,62px));gap:6px;margin-bottom:8px}
+.scores li{padding:4px 2px;font-size:13px;line-height:1.2}
+.scores b{font-size:20px}
+.levels{max-width:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,400px),1fr));column-gap:28px;margin-bottom:8px}
+.levels li{grid-template-columns:52px 1fr;gap:10px;padding:5px 0}
+.lv{font-size:19px}
+.levels i{font-size:14px}
+.items{grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:8px;margin-bottom:10px}
+.item{padding:9px 44px 9px 12px;line-height:1.35}
+.item .why{font-size:15px}
+.slot,.where{font-size:14px}
+.slot{margin-bottom:2px!important}
+.where{margin-top:3px}
+.tick{top:0;right:0}
+.tick::before{width:20px;height:20px;font-size:17px;line-height:16px}
+.warn{padding:8px 14px;margin:8px 0}
+.list{margin:6px 0 10px;max-width:none}
+.list li{margin-bottom:4px}
+th,td{padding:6px 12px 6px 0}
+.spoiler{padding:8px 14px;margin:10px 0}
+.src{font-size:15px}
+@media(max-width:600px){
+.who{grid-template-columns:56px 1fr;align-items:start;gap:12px}
+.who .crest{width:56px;height:56px}
+.who .intro{margin-left:-68px}
+.party{grid-template-columns:1fr;gap:8px}
+.scene div{padding:14px 16px 0}
+.scores{gap:4px}
+.stack tr{padding-block:6px}
+}
